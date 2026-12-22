@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://digitalmotioncreative.github.io/DMCWebsite/sitemap.xml
