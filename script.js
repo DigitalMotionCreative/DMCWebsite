@@ -25,13 +25,48 @@ const botDetailContent = document.getElementById('botDetailContent');
 const homeMain = document.querySelector('body > main');
 
 const botData = [
-  {name:'Casual Updates', icon:'01', description:'Your home for everyday DMC news, development progress, small announcements and behind-the-scenes updates.', example:'Development notes, project progress and general announcements.'},
-  {name:'Funny Updates', icon:'02', description:'The fun side of DMC. This bot brings silly moments, jokes, playful announcements and entertaining content.', example:'Funny DMC moments, playful posts and light-hearted news.'},
-  {name:'New Mode Updates', icon:'03', description:'Discover new modes, features and new ways to experience DMC projects.', example:'New modes, feature previews and experience changes.'},
-  {name:'Mysterious Updates', icon:'04', description:'A place for secret project teasers, mysterious announcements and upcoming surprises.', example:'Cryptic hints, previews and surprise announcements.'},
-  {name:'Premium Updates', icon:'05', description:'Special releases, premium features and selected announcements from DMC.', example:'Premium feature news and special releases.'},
-  {name:'Major Updates', icon:'06', description:'Important DMC announcements, large upgrades and major project releases.', example:'Major version updates, important changes and launch news.'},
-  {name:'Luxury Updates', icon:'07', description:'The elegant side of DMC, featuring polished presentations and luxurious digital experiences.', example:'Special visual experiences, refined designs and showcase announcements.'}
+  {
+    name:'Casual Updates',
+    icon:'01',
+    description:'A relaxed space for keeping up with everything happening at DMC. Discover everyday progress, small improvements, project activities, development stories and behind-the-scenes moments. No complicated announcements — just simple updates to help you stay connected with DMC.',
+    example:'Everyday project progress, development stories, small improvements and general DMC news.'
+  },
+  {
+    name:'Funny Updates',
+    icon:'02',
+    description:'Not everything has to be serious! This is where DMC gets playful. Expect funny moments, jokes, creative humour, unexpected surprises and entertaining messages. It is all about enjoying the lighter side of technology and creativity.',
+    example:'Funny moments, jokes, playful announcements and entertaining DMC content.'
+  },
+  {
+    name:'New Mode Updates',
+    icon:'03',
+    description:'Something new is happening at DMC! This category introduces new modes, features, tools and experiences. Find out what has changed, how new features work and what exciting possibilities they bring to DMC projects.',
+    example:'New modes, feature introductions, demonstrations and explanations of new experiences.'
+  },
+  {
+    name:'Mysterious Updates',
+    icon:'04',
+    description:'Some surprises are better revealed gradually. This category brings you mysterious announcements, secret hints, project teasers and sneak peeks of things being developed behind the scenes. Follow the clues and discover what is coming next.',
+    example:'Mysterious hints, early previews, project teasers and upcoming surprises.'
+  },
+  {
+    name:'Premium Updates',
+    icon:'05',
+    description:'Explore special DMC features, advanced capabilities, selected releases and important improvements designed to make the experience even better. This category highlights the extra details and developments that make DMC projects stand out.',
+    example:'Advanced features, special releases, selected improvements and detailed feature announcements.'
+  },
+  {
+    name:'Major Updates',
+    icon:'06',
+    description:'When something important happens at DMC, this is where you find out. Discover major upgrades, significant project changes, new releases and important announcements, with clear explanations of what has changed and why it matters.',
+    example:'Major upgrades, important announcements, significant changes and new project releases.'
+  },
+  {
+    name:'Luxury Updates',
+    icon:'07',
+    description:'Discover the refined and stylish side of DMC. This category showcases elegant designs, sophisticated digital experiences, premium-looking presentations and carefully polished creative projects. It is about combining technology, creativity and visual excellence.',
+    example:'Elegant designs, sophisticated presentations, refined interfaces and showcase experiences.'
+  }
 ];
 
 function showBotUpdates() {

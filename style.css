@@ -379,3 +379,101 @@ body.dmc-viewer-open {
         padding-right: 4%;
     }
 }
+
+/* DMC Seven-Bot Showcase */
+.bot-showcase {
+  max-width: 1050px;
+  margin: 25px auto 35px;
+  text-align: center;
+}
+.bot-showcase img {
+  display: block;
+  width: 100%;
+  max-height: 480px;
+  object-fit: contain;
+  border-radius: 18px;
+  border: 1px solid rgba(80, 180, 255, .35);
+  background: #080d18;
+}
+.bot-showcase p {
+  color: #70dfff;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 14px;
+}
+
+/* Individual DMC Update Bot Portraits */
+.bot-portrait {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 12px 12px 0 0;
+}
+
+@media(max-width:600px) {
+  .bot-portrait {
+    height: 135px;
+  }
+}
+
+
+/* DMC Wallpaper Studio release card */
+.release-card {
+  margin-top: 22px;
+  padding: 22px;
+  border: 1px solid rgba(53,191,255,.3);
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(22,139,208,.13), rgba(17,29,48,.85));
+}
+.release-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.release-icon { font-size: 30px; }
+.release-version {
+  color: #35bfff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+.release-card h3 {
+  margin: 15px 0 8px;
+  color: #e7f0fc;
+  font-size: 21px;
+}
+.release-card p {
+  line-height: 1.6;
+}
+.release-features {
+  padding-left: 20px;
+  color: #c5d6e9;
+  line-height: 1.9;
+  font-size: 13px;
+}
+.release-download {
+  display: block;
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: #168bd0;
+  color: #fff;
+  text-align: center;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background .2s, transform .2s;
+}
+.release-download:hover {
+  background: #0875b8;
+  transform: translateY(-2px);
+}
+.release-platform, .release-install {
+  color: #8fa5c0;
+  font-size: 12px;
+}
+.release-platform { margin-top: 12px; }
+.release-install { margin-bottom: 0; }
